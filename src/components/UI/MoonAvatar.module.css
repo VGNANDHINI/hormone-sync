@@ -1,0 +1,145 @@
+.container {
+  width: 100%;
+  height: 100%;
+  min-height: 450px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: radial-gradient(circle at center, #0a0b12 0%, #020306 100%);
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* Base aura behind moon */
+.aura {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(120, 160, 255, 0.12) 0%, transparent 60%);
+  border-radius: 50%;
+  z-index: 1;
+}
+
+/* Orbit Ring */
+.orbitRing {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 50%;
+  z-index: 1;
+  animation: orbitSpin 40s linear infinite;
+  box-sizing: border-box;
+}
+
+@keyframes orbitSpin {
+  0% { transform: rotate(0deg) scale(1); }
+  50% { transform: rotate(180deg) scale(1.02); }
+  100% { transform: rotate(360deg) scale(1); }
+}
+
+/* Wrapper controls the scaling and rotation */
+.moonWrapper {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  z-index: 2;
+  border-radius: 50%;
+  /* Combine pulse and slow Y-axis rotation */
+  animation: pulseRotate 6s ease-in-out infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes pulseRotate {
+  0% { transform: scale(1) rotateY(0deg); }
+  50% { transform: scale(1.03) rotateY(5deg); }
+  100% { transform: scale(1) rotateY(0deg); }
+}
+
+/* The Moon graphic */
+.moon {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  /* High res accurate moon map */
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg');
+  background-size: cover;
+  background-position: center;
+  overflow: hidden; /* Important to clip the sliding mask */
+  position: relative;
+  /* Inner shadow creates base spherical 3D depth */
+  box-shadow: inset -30px -30px 60px rgba(0, 0, 0, 0.8), inset 10px 10px 20px rgba(255, 255, 255, 0.1);
+  background-color: #f4f6f0;
+}
+
+/* 
+  Phase mask - a black overlay that slides horizontally to cover the moon.
+*/
+.phaseMask {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #030408;
+  border-radius: 50%;
+  /* Smoothly transition any translation changes for phases */
+  transition: transform 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+  /* The soft edge simulates a natural terminator line */
+  box-shadow: -20px 0 40px rgba(3, 4, 8, 1);
+}
+
+/* Glow Layer - sits behind/with the moon inside wrapper but extends out */
+.glowLayer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  transition: box-shadow 1.5s ease;
+  pointer-events: none;
+}
+
+/* Health status specific animations modifying the wrapper or glow */
+.stateHigh {
+  opacity: 1;
+}
+
+.stateMedium {
+  animation: pulseRotate 6s ease-in-out infinite, fadeMedium 4s ease-in-out infinite;
+}
+
+@keyframes fadeMedium {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.stateLow {
+  animation: pulseRotate 6s ease-in-out infinite, flicker 3s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+@keyframes flicker {
+  0%, 100% { opacity: 0.9; }
+  30% { opacity: 0.7; }
+  35% { opacity: 0.85; }
+  45% { opacity: 0.6; }
+  50% { opacity: 0.95; }
+  75% { opacity: 0.8; }
+}
+
+/* Health Glow styles */
+.glowHigh {
+  box-shadow: 0 0 50px rgba(255, 255, 255, 0.6), 0 0 100px rgba(180, 210, 255, 0.3);
+}
+
+.glowMedium {
+  box-shadow: 0 0 30px rgba(150, 200, 255, 0.4);
+}
+
+.glowLow {
+  box-shadow: 0 0 40px rgba(255, 70, 70, 0.5);
+}

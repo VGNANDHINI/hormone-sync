@@ -1,0 +1,3002 @@
+[
+  {
+    "step": 0,
+    "healthScore": 30,
+    "reward": 100,
+    "cumulativeReward": 100
+  },
+  {
+    "step": 1,
+    "healthScore": 31,
+    "reward": 100,
+    "cumulativeReward": 200
+  },
+  {
+    "step": 2,
+    "healthScore": 33,
+    "reward": 100,
+    "cumulativeReward": 300
+  },
+  {
+    "step": 3,
+    "healthScore": 35,
+    "reward": 100,
+    "cumulativeReward": 400
+  },
+  {
+    "step": 4,
+    "healthScore": 36,
+    "reward": 100,
+    "cumulativeReward": 500
+  },
+  {
+    "step": 5,
+    "healthScore": 38,
+    "reward": 100,
+    "cumulativeReward": 600
+  },
+  {
+    "step": 6,
+    "healthScore": 39,
+    "reward": 100,
+    "cumulativeReward": 700
+  },
+  {
+    "step": 7,
+    "healthScore": 42,
+    "reward": 100,
+    "cumulativeReward": 800
+  },
+  {
+    "step": 8,
+    "healthScore": 43,
+    "reward": 100,
+    "cumulativeReward": 900
+  },
+  {
+    "step": 9,
+    "healthScore": 46,
+    "reward": 100,
+    "cumulativeReward": 1000
+  },
+  {
+    "step": 10,
+    "healthScore": 48,
+    "reward": 100,
+    "cumulativeReward": 1100
+  },
+  {
+    "step": 11,
+    "healthScore": 50,
+    "reward": 100,
+    "cumulativeReward": 1200
+  },
+  {
+    "step": 12,
+    "healthScore": 51,
+    "reward": 91,
+    "cumulativeReward": 1291
+  },
+  {
+    "step": 13,
+    "healthScore": 52,
+    "reward": 100,
+    "cumulativeReward": 1391
+  },
+  {
+    "step": 14,
+    "healthScore": 55,
+    "reward": 100,
+    "cumulativeReward": 1491
+  },
+  {
+    "step": 15,
+    "healthScore": 57,
+    "reward": 100,
+    "cumulativeReward": 1591
+  },
+  {
+    "step": 16,
+    "healthScore": 60,
+    "reward": 100,
+    "cumulativeReward": 1691
+  },
+  {
+    "step": 17,
+    "healthScore": 62,
+    "reward": 100,
+    "cumulativeReward": 1791
+  },
+  {
+    "step": 18,
+    "healthScore": 64,
+    "reward": 100,
+    "cumulativeReward": 1891
+  },
+  {
+    "step": 19,
+    "healthScore": 65,
+    "reward": 98,
+    "cumulativeReward": 1989
+  },
+  {
+    "step": 20,
+    "healthScore": 67,
+    "reward": 100,
+    "cumulativeReward": 2089
+  },
+  {
+    "step": 21,
+    "healthScore": 69,
+    "reward": 100,
+    "cumulativeReward": 2189
+  },
+  {
+    "step": 22,
+    "healthScore": 71,
+    "reward": 100,
+    "cumulativeReward": 2289
+  },
+  {
+    "step": 23,
+    "healthScore": 72,
+    "reward": 87,
+    "cumulativeReward": 2376
+  },
+  {
+    "step": 24,
+    "healthScore": 73,
+    "reward": 100,
+    "cumulativeReward": 2476
+  },
+  {
+    "step": 25,
+    "healthScore": 75,
+    "reward": 100,
+    "cumulativeReward": 2576
+  },
+  {
+    "step": 26,
+    "healthScore": 77,
+    "reward": 100,
+    "cumulativeReward": 2676
+  },
+  {
+    "step": 27,
+    "healthScore": 77,
+    "reward": 40,
+    "cumulativeReward": 2716
+  },
+  {
+    "step": 28,
+    "healthScore": 78,
+    "reward": 83,
+    "cumulativeReward": 2799
+  },
+  {
+    "step": 29,
+    "healthScore": 80,
+    "reward": 100,
+    "cumulativeReward": 2899
+  },
+  {
+    "step": 30,
+    "healthScore": 81,
+    "reward": 84,
+    "cumulativeReward": 2983
+  },
+  {
+    "step": 31,
+    "healthScore": 82,
+    "reward": 26,
+    "cumulativeReward": 3009
+  },
+  {
+    "step": 32,
+    "healthScore": 82,
+    "reward": 14,
+    "cumulativeReward": 3023
+  },
+  {
+    "step": 33,
+    "healthScore": 83,
+    "reward": 13,
+    "cumulativeReward": 3036
+  },
+  {
+    "step": 34,
+    "healthScore": 83,
+    "reward": 47,
+    "cumulativeReward": 3083
+  },
+  {
+    "step": 35,
+    "healthScore": 84,
+    "reward": 39,
+    "cumulativeReward": 3122
+  },
+  {
+    "step": 36,
+    "healthScore": 84,
+    "reward": 38,
+    "cumulativeReward": 3160
+  },
+  {
+    "step": 37,
+    "healthScore": 85,
+    "reward": 25,
+    "cumulativeReward": 3185
+  },
+  {
+    "step": 38,
+    "healthScore": 85,
+    "reward": 6,
+    "cumulativeReward": 3191
+  },
+  {
+    "step": 39,
+    "healthScore": 85,
+    "reward": 24,
+    "cumulativeReward": 3215
+  },
+  {
+    "step": 40,
+    "healthScore": 86,
+    "reward": 46,
+    "cumulativeReward": 3261
+  },
+  {
+    "step": 41,
+    "healthScore": 87,
+    "reward": 9,
+    "cumulativeReward": 3270
+  },
+  {
+    "step": 42,
+    "healthScore": 87,
+    "reward": 7,
+    "cumulativeReward": 3277
+  },
+  {
+    "step": 43,
+    "healthScore": 87,
+    "reward": 2,
+    "cumulativeReward": 3279
+  },
+  {
+    "step": 44,
+    "healthScore": 87,
+    "reward": 17,
+    "cumulativeReward": 3296
+  },
+  {
+    "step": 45,
+    "healthScore": 88,
+    "reward": 32,
+    "cumulativeReward": 3328
+  },
+  {
+    "step": 46,
+    "healthScore": 88,
+    "reward": 8,
+    "cumulativeReward": 3336
+  },
+  {
+    "step": 47,
+    "healthScore": 88,
+    "reward": 19,
+    "cumulativeReward": 3355
+  },
+  {
+    "step": 48,
+    "healthScore": 88,
+    "reward": 22,
+    "cumulativeReward": 3377
+  },
+  {
+    "step": 49,
+    "healthScore": 89,
+    "reward": 39,
+    "cumulativeReward": 3416
+  },
+  {
+    "step": 50,
+    "healthScore": 89,
+    "reward": 6,
+    "cumulativeReward": 3422
+  },
+  {
+    "step": 51,
+    "healthScore": 89,
+    "reward": 22,
+    "cumulativeReward": 3444
+  },
+  {
+    "step": 52,
+    "healthScore": 89,
+    "reward": 43,
+    "cumulativeReward": 3487
+  },
+  {
+    "step": 53,
+    "healthScore": 90,
+    "reward": 43,
+    "cumulativeReward": 3530
+  },
+  {
+    "step": 54,
+    "healthScore": 90,
+    "reward": 22,
+    "cumulativeReward": 3552
+  },
+  {
+    "step": 55,
+    "healthScore": 90,
+    "reward": 3,
+    "cumulativeReward": 3555
+  },
+  {
+    "step": 56,
+    "healthScore": 90,
+    "reward": 13,
+    "cumulativeReward": 3568
+  },
+  {
+    "step": 57,
+    "healthScore": 91,
+    "reward": 48,
+    "cumulativeReward": 3616
+  },
+  {
+    "step": 58,
+    "healthScore": 91,
+    "reward": 15,
+    "cumulativeReward": 3631
+  },
+  {
+    "step": 59,
+    "healthScore": 91,
+    "reward": 5,
+    "cumulativeReward": 3636
+  },
+  {
+    "step": 60,
+    "healthScore": 91,
+    "reward": 16,
+    "cumulativeReward": 3652
+  },
+  {
+    "step": 61,
+    "healthScore": 91,
+    "reward": 11,
+    "cumulativeReward": 3663
+  },
+  {
+    "step": 62,
+    "healthScore": 91,
+    "reward": 28,
+    "cumulativeReward": 3691
+  },
+  {
+    "step": 63,
+    "healthScore": 91,
+    "reward": 7,
+    "cumulativeReward": 3698
+  },
+  {
+    "step": 64,
+    "healthScore": 92,
+    "reward": 42,
+    "cumulativeReward": 3740
+  },
+  {
+    "step": 65,
+    "healthScore": 92,
+    "reward": 3,
+    "cumulativeReward": 3743
+  },
+  {
+    "step": 66,
+    "healthScore": 92,
+    "reward": 12,
+    "cumulativeReward": 3755
+  },
+  {
+    "step": 67,
+    "healthScore": 92,
+    "reward": 5,
+    "cumulativeReward": 3760
+  },
+  {
+    "step": 68,
+    "healthScore": 92,
+    "reward": 27,
+    "cumulativeReward": 3787
+  },
+  {
+    "step": 69,
+    "healthScore": 92,
+    "reward": 1,
+    "cumulativeReward": 3788
+  },
+  {
+    "step": 70,
+    "healthScore": 93,
+    "reward": 46,
+    "cumulativeReward": 3834
+  },
+  {
+    "step": 71,
+    "healthScore": 93,
+    "reward": 14,
+    "cumulativeReward": 3848
+  },
+  {
+    "step": 72,
+    "healthScore": 93,
+    "reward": 8,
+    "cumulativeReward": 3856
+  },
+  {
+    "step": 73,
+    "healthScore": 93,
+    "reward": 22,
+    "cumulativeReward": 3878
+  },
+  {
+    "step": 74,
+    "healthScore": 93,
+    "reward": 14,
+    "cumulativeReward": 3892
+  },
+  {
+    "step": 75,
+    "healthScore": 93,
+    "reward": 12,
+    "cumulativeReward": 3904
+  },
+  {
+    "step": 76,
+    "healthScore": 94,
+    "reward": 17,
+    "cumulativeReward": 3921
+  },
+  {
+    "step": 77,
+    "healthScore": 94,
+    "reward": 12,
+    "cumulativeReward": 3933
+  },
+  {
+    "step": 78,
+    "healthScore": 94,
+    "reward": 12,
+    "cumulativeReward": 3945
+  },
+  {
+    "step": 79,
+    "healthScore": 94,
+    "reward": 1,
+    "cumulativeReward": 3946
+  },
+  {
+    "step": 80,
+    "healthScore": 94,
+    "reward": 12,
+    "cumulativeReward": 3958
+  },
+  {
+    "step": 81,
+    "healthScore": 94,
+    "reward": 23,
+    "cumulativeReward": 3981
+  },
+  {
+    "step": 82,
+    "healthScore": 94,
+    "reward": 11,
+    "cumulativeReward": 3992
+  },
+  {
+    "step": 83,
+    "healthScore": 95,
+    "reward": 31,
+    "cumulativeReward": 4023
+  },
+  {
+    "step": 84,
+    "healthScore": 95,
+    "reward": 31,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 85,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 86,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 87,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 88,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 89,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 90,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 91,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 92,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 93,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 94,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 95,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 96,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 97,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 98,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 99,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 100,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 101,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 102,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 103,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 104,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 105,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 106,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 107,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 108,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 109,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 110,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 111,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 112,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 113,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 114,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 115,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 116,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 117,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 118,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 119,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 120,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 121,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 122,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 123,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 124,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 125,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 126,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 127,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 128,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 129,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 130,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 131,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 132,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 133,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 134,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 135,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 136,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 137,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 138,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 139,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 140,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 141,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 142,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 143,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 144,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 145,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 146,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 147,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 148,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 149,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 150,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 151,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 152,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 153,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 154,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 155,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 156,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 157,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 158,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 159,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 160,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 161,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 162,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 163,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 164,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 165,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 166,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 167,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 168,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 169,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 170,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 171,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 172,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 173,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 174,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 175,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 176,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 177,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 178,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 179,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 180,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 181,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 182,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 183,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 184,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 185,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 186,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 187,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 188,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 189,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 190,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 191,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 192,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 193,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 194,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 195,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 196,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 197,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 198,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 199,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 200,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 201,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 202,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 203,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 204,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 205,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 206,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 207,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 208,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 209,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 210,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 211,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 212,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 213,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 214,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 215,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 216,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 217,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 218,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 219,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 220,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 221,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 222,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 223,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 224,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 225,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 226,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 227,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 228,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 229,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 230,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 231,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 232,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 233,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 234,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 235,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 236,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 237,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 238,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 239,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 240,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 241,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 242,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 243,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 244,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 245,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 246,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 247,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 248,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 249,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 250,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 251,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 252,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 253,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 254,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 255,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 256,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 257,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 258,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 259,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 260,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 261,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 262,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 263,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 264,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 265,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 266,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 267,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 268,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 269,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 270,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 271,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 272,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 273,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 274,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 275,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 276,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 277,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 278,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 279,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 280,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 281,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 282,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 283,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 284,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 285,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 286,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 287,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 288,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 289,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 290,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 291,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 292,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 293,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 294,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 295,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 296,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 297,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 298,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 299,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 300,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 301,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 302,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 303,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 304,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 305,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 306,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 307,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 308,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 309,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 310,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 311,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 312,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 313,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 314,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 315,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 316,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 317,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 318,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 319,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 320,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 321,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 322,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 323,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 324,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 325,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 326,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 327,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 328,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 329,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 330,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 331,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 332,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 333,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 334,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 335,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 336,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 337,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 338,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 339,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 340,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 341,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 342,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 343,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 344,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 345,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 346,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 347,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 348,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 349,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 350,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 351,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 352,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 353,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 354,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 355,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 356,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 357,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 358,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 359,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 360,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 361,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 362,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 363,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 364,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 365,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 366,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 367,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 368,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 369,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 370,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 371,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 372,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 373,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 374,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 375,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 376,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 377,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 378,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 379,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 380,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 381,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 382,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 383,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 384,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 385,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 386,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 387,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 388,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 389,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 390,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 391,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 392,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 393,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 394,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 395,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 396,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 397,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 398,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 399,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 400,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 401,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 402,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 403,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 404,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 405,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 406,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 407,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 408,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 409,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 410,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 411,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 412,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 413,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 414,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 415,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 416,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 417,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 418,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 419,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 420,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 421,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 422,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 423,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 424,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 425,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 426,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 427,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 428,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 429,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 430,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 431,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 432,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 433,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 434,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 435,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 436,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 437,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 438,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 439,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 440,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 441,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 442,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 443,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 444,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 445,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 446,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 447,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 448,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 449,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 450,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 451,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 452,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 453,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 454,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 455,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 456,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 457,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 458,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 459,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 460,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 461,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 462,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 463,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 464,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 465,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 466,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 467,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 468,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 469,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 470,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 471,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 472,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 473,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 474,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 475,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 476,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 477,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 478,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 479,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 480,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 481,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 482,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 483,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 484,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 485,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 486,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 487,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 488,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 489,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 490,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 491,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 492,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 493,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 494,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 495,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 496,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 497,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 498,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  },
+  {
+    "step": 499,
+    "healthScore": 95,
+    "reward": 0,
+    "cumulativeReward": 4054
+  }
+]
